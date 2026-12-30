@@ -120,12 +120,10 @@
 // }
 
 
-import { useAuth } from "./hooks/useAuth";
-
+import { AppRouter } from "./routes/AppRouter";
 
 function App() {
-  const { user, loading } = useAuth();
-  return <p>{loading ? 'Cargando...' : user ? user.email : 'Sin sesión'}</p>
+  return <AppRouter />;
 }
 
 export default App
