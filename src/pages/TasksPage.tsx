@@ -1,11 +1,9 @@
-import { useNavigate } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
 import { cerrarSesion } from "../services/authService";
 
 
 export function TasksPage() {
     const { user } = useAuth();
-    const navigate = useNavigate();
 
     async function manejarLogout() {
         await cerrarSesion();
